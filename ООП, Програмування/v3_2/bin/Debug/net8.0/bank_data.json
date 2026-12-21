@@ -1,93 +1,102 @@
 [
   {
-    "Id": "234c88de-bfef-4912-860f-04f13d150a85",
-    "Balance": 1100,
+    "Id": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
+    "Balance": 1200,
     "Currency": 0,
     "Transactions": [
       {
-        "Id": "cde6f5e0-226d-417c-99cf-9988a46ed03c",
+        "Id": "54d9a25c-9a2f-4d0f-bf0c-7ac046314b33",
         "Type": 0,
         "Amount": 1000,
-        "Date": "2026-12-21T08:34:13.5573926+02:00",
+        "Date": "2026-12-21T12:01:47.5248134+02:00",
         "SenderAccountId": null,
-        "ReceiverAccountId": "234c88de-bfef-4912-860f-04f13d150a85",
+        "ReceiverAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
         "BalanceAfter": 1000
       },
       {
-        "Id": "f26c1240-be35-4699-8646-6ff5a3195f94",
+        "Id": "20e37f4b-ec20-492d-91c5-7fdc6c824f10",
         "Type": 0,
         "Amount": 500,
-        "Date": "2026-12-21T08:34:13.5632232+02:00",
+        "Date": "2026-12-21T12:01:47.5306762+02:00",
         "SenderAccountId": null,
-        "ReceiverAccountId": "234c88de-bfef-4912-860f-04f13d150a85",
+        "ReceiverAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
         "BalanceAfter": 1500
       },
       {
-        "Id": "2a568c8e-6c9a-49e4-a20c-4ac5c9e194f5",
+        "Id": "7fb305c2-0dd2-4184-83ca-d6736270ad87",
         "Type": 1,
         "Amount": 200,
-        "Date": "2026-12-21T08:34:13.5635098+02:00",
-        "SenderAccountId": "234c88de-bfef-4912-860f-04f13d150a85",
+        "Date": "2026-12-21T12:01:47.530913+02:00",
+        "SenderAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
         "ReceiverAccountId": null,
         "BalanceAfter": 1300
       },
       {
-        "Id": "924dd716-4b4f-4136-bed3-e7e6a90b29e6",
+        "Id": "f54e734b-780c-4393-b02c-4de310b63677",
         "Type": 3,
         "Amount": 300,
-        "Date": "2026-12-21T08:34:13.5640828+02:00",
-        "SenderAccountId": "234c88de-bfef-4912-860f-04f13d150a85",
-        "ReceiverAccountId": "b4455a44-dd00-48bf-ac85-63e97d5e9f1a",
+        "Date": "2026-12-21T12:01:47.531201+02:00",
+        "SenderAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
+        "ReceiverAccountId": "96c66cb8-8cff-41ae-b9c2-31c690770e0a",
         "BalanceAfter": 1000
       },
       {
-        "Id": "98f0c4a5-8373-48e1-998b-43ce938bcc0d",
+        "Id": "aaeb1a8e-e7a5-4c45-a656-a5bc9468ff95",
         "Type": 0,
         "Amount": 100,
-        "Date": "2026-12-21T08:34:33.1791588+02:00",
+        "Date": "2026-12-21T12:14:21.380518+02:00",
         "SenderAccountId": null,
-        "ReceiverAccountId": "234c88de-bfef-4912-860f-04f13d150a85",
+        "ReceiverAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
         "BalanceAfter": 1100
+      },
+      {
+        "Id": "f0fc1945-583b-42b8-811f-dde876f32f17",
+        "Type": 0,
+        "Amount": 100,
+        "Date": "2026-12-21T12:21:31.1886788+02:00",
+        "SenderAccountId": null,
+        "ReceiverAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
+        "BalanceAfter": 1200
       }
     ]
   },
   {
-    "Id": "b4455a44-dd00-48bf-ac85-63e97d5e9f1a",
+    "Id": "96c66cb8-8cff-41ae-b9c2-31c690770e0a",
     "Balance": 800,
     "Currency": 0,
     "Transactions": [
       {
-        "Id": "be0ff022-96dc-472b-9044-908274554e24",
+        "Id": "51b4f442-0d82-4336-aba7-14e0bcca37f1",
         "Type": 0,
         "Amount": 500,
-        "Date": "2026-12-21T08:34:13.5629559+02:00",
+        "Date": "2026-12-21T12:01:47.5303226+02:00",
         "SenderAccountId": null,
-        "ReceiverAccountId": "b4455a44-dd00-48bf-ac85-63e97d5e9f1a",
+        "ReceiverAccountId": "96c66cb8-8cff-41ae-b9c2-31c690770e0a",
         "BalanceAfter": 500
       },
       {
-        "Id": "924dd716-4b4f-4136-bed3-e7e6a90b29e6",
+        "Id": "f54e734b-780c-4393-b02c-4de310b63677",
         "Type": 2,
         "Amount": 300,
-        "Date": "2026-12-21T08:34:13.5640828+02:00",
-        "SenderAccountId": "234c88de-bfef-4912-860f-04f13d150a85",
-        "ReceiverAccountId": "b4455a44-dd00-48bf-ac85-63e97d5e9f1a",
+        "Date": "2026-12-21T12:01:47.531201+02:00",
+        "SenderAccountId": "713e52c6-fbb3-42dd-9b60-87038e2c4e5f",
+        "ReceiverAccountId": "96c66cb8-8cff-41ae-b9c2-31c690770e0a",
         "BalanceAfter": 800
       }
     ]
   },
   {
-    "Id": "c0b4bbbc-3036-4601-a783-05c48e530ffd",
+    "Id": "2f81123d-34f6-4795-86f3-d2817f3df30d",
     "Balance": 100,
     "Currency": 1,
     "Transactions": [
       {
-        "Id": "782f3c15-dbc6-415b-be07-263f7ddd915c",
+        "Id": "15823fdd-a4ec-4354-bc19-ca811262bb50",
         "Type": 0,
         "Amount": 100,
-        "Date": "2026-12-21T08:34:13.5629588+02:00",
+        "Date": "2026-12-21T12:01:47.5303252+02:00",
         "SenderAccountId": null,
-        "ReceiverAccountId": "c0b4bbbc-3036-4601-a783-05c48e530ffd",
+        "ReceiverAccountId": "2f81123d-34f6-4795-86f3-d2817f3df30d",
         "BalanceAfter": 100
       }
     ]

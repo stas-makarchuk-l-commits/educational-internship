@@ -33,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\v3_2\\v3_2.csproj",
+      "projectUniqueName": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\v3_2\\v3_2.csproj",
       "projectName": "v3_2",
-      "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\v3_2\\v3_2.csproj",
+      "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\v3_2\\v3_2.csproj",
       "packagesPath": "C:\\Users\\Stas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\v3_2\\obj\\",
+      "outputPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\v3_2\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\Visual Studio\\Components\\NuGetPackages"
@@ -59,8 +59,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\BankLibrary\\BankLibrary.csproj": {
-              "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\BankLibrary\\BankLibrary.csproj"
+            "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\BankLibrary\\BankLibrary.csproj": {
+              "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\BankLibrary\\BankLibrary.csproj"
             }
           }
         }

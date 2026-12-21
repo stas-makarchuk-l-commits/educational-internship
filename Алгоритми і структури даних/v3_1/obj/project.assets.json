@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\v3_1\\v3_1.csproj",
+      "projectUniqueName": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\Алгоритми і структури даних\\v3_1\\v3_1.csproj",
       "projectName": "v3_1",
-      "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\v3_1\\v3_1.csproj",
+      "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\Алгоритми і структури даних\\v3_1\\v3_1.csproj",
       "packagesPath": "C:\\Users\\Stas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\v3_1\\obj\\",
+      "outputPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\Алгоритми і структури даних\\v3_1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\Visual Studio\\Components\\NuGetPackages"

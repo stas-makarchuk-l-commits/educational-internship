@@ -10,3 +10,15 @@ C:\Users\Stas\Desktop\ПРАКТИКА\BankLibrary\obj\Debug\net8.0\BankLibrary.
 C:\Users\Stas\Desktop\ПРАКТИКА\BankLibrary\obj\Debug\net8.0\refint\BankLibrary.dll
 C:\Users\Stas\Desktop\ПРАКТИКА\BankLibrary\obj\Debug\net8.0\BankLibrary.pdb
 C:\Users\Stas\Desktop\ПРАКТИКА\BankLibrary\obj\Debug\net8.0\ref\BankLibrary.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\bin\Debug\net8.0\BankLibrary.deps.json
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\bin\Debug\net8.0\BankLibrary.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\bin\Debug\net8.0\BankLibrary.pdb
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.AssemblyInfoInputs.cache
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.AssemblyInfo.cs
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.sourcelink.json
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\refint\BankLibrary.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\BankLibrary.pdb
+C:\Users\Stas\Desktop\ПРАКТИКА\ООП, Програмування\BankLibrary\obj\Debug\net8.0\ref\BankLibrary.dll

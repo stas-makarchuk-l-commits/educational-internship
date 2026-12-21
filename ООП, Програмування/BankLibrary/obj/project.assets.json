@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\BankLibrary\\BankLibrary.csproj",
+      "projectUniqueName": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\BankLibrary\\BankLibrary.csproj",
       "projectName": "BankLibrary",
-      "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\BankLibrary\\BankLibrary.csproj",
+      "projectPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\BankLibrary\\BankLibrary.csproj",
       "packagesPath": "C:\\Users\\Stas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\BankLibrary\\obj\\",
+      "outputPath": "C:\\Users\\Stas\\Desktop\\ПРАКТИКА\\ООП, Програмування\\BankLibrary\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\Visual Studio\\Components\\NuGetPackages"
