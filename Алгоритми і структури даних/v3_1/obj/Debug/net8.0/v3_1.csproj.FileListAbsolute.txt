@@ -1,0 +1,15 @@
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\bin\Debug\net8.0\v3_1.exe
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\bin\Debug\net8.0\v3_1.deps.json
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\bin\Debug\net8.0\v3_1.runtimeconfig.json
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\bin\Debug\net8.0\v3_1.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\bin\Debug\net8.0\v3_1.pdb
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.AssemblyInfoInputs.cache
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.AssemblyInfo.cs
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.csproj.CoreCompileInputs.cache
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.sourcelink.json
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\refint\v3_1.dll
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.pdb
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\v3_1.genruntimeconfig.cache
+C:\Users\Stas\Desktop\ПРАКТИКА\v3_1\obj\Debug\net8.0\ref\v3_1.dll
